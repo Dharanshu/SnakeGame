@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/snakeGame.png" type="image/x-icon">
+</head>
+
+<body>
+    <h2 class="game-over">Game Over</h2>
+    <div class="outer-board">
+        <h1>Snake Game</h1>
+        <div class="board"></div>
+        <div class="buttons hide">
+            <button class="move key" data-key="ArrowUp" style="--v:3">
+                <img src="./images/up-arrow.png" height="30px" width="30px" alt="" id="up">
+            </button>
+            <button class="move key" data-key="ArrowRight" style="--v:4">
+                <img src="./images/right-arrow.png" height="30px" width="30px" alt="" id="right">
+            </button>
+            <button class="move key" data-key="ArrowDown" style="--v:1">
+                <img src="./images/down-arrow.png" height="30px" width="30px" alt="" id="down">
+            </button>
+            <button class="move key" data-key="ArrowLeft" style="--v:2">
+                <img src="./images/left-arrow.png" height="30px" width="30px" alt="" id="left">
+            </button>
+        </div>
+    </div>
+    <button class="reset-game">Restart Game</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
